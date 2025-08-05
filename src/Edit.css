@@ -1,0 +1,34 @@
+/* styles.css */
+
+.page-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center; /* vertical center on viewport */
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.meme-container {
+  position: relative;
+  width: 700px;
+  border: 1px solid black;
+}
+
+.button-group {
+  display: flex;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.button-group button {
+  padding: 8px 16px;
+  background-color: hotpink; /* change per button if needed */
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.button-group button.save {
+  background-color: green;
+}
